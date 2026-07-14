@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeituraPlay</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80") center center/cover no-repeat fixed;
+    min-height:100vh;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,70,120,.65);
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+header h1{
+    font-size:52px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.frases{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:25px 0;
+}
+
+.frase{
+    background:#ffffffdd;
+    padding:12px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    color:#0d5e94;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+.card{
+    background:#ffffffee;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+h2{
+    color:#0b5c90;
+    margin-bottom:15px;
+}
+
+.playlist{
+    display:grid;
+    gap:15px;
+}
+
+.item{
+    background:#eaf6ff;
+    border-left:8px solid #1c88d6;
+    padding:15px;
+    border-radius:12px;
+}
+
+.item h3{
+    color:#0d5e94;
+}
+
+.item p{
+    color:#444;
+}
+
+form{
+    display:grid;
+    gap:12px;
+}
+
+input,textarea{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:14px;
+    background:#1d9bf0;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0f74b6;
+}
+
+footer{
+    margin-top:30px;
+    text-align:center;
+    color:white;
+    font-size:18px;
+}
+
+@media(max-width:900px){
+.grid{
+grid-template-columns:1fr;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>📚 LeituraPlay</h1>
+<p>Playlist de Leitura • Cadastro de Leitura</p>
+</header>
+
+<div class="frases">
+<div class="frase">📖 Leitura com prazer</div>
+<div class="frase">✨ Ler é viajar na imaginação</div>
+<div class="frase">🌎 Cada conto abre um novo mundo</div>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🎧 Playlist de Contos</h2>
+
+<div class="playlist">
+
+<div class="item">
+<h3>🐺 Chapeuzinho Vermelho</h3>
+<p>Um clássico sobre coragem e esperteza.</p>
+</div>
+
+<div class="item">
+<h3>🪄 João e Maria</h3>
+<p>Uma aventura cheia de mistérios.</p>
+</div>
+
+<div class="item">
+<h3>👑 A Bela Adormecida</h3>
+<p>Um conto repleto de magia.</p>
+</div>
+
+<div class="item">
+<h3>🐱 O Gato de Botas</h3>
+<p>Inteligência e criatividade para vencer desafios.</p>
+</div>
+
+<div class="item">
+<h3>🧚 Cinderela</h3>
+<p>Um conto sobre esperança e bondade.</p>
+</div>
+
+<div class="item">
+<h3>🌳 O Pequeno Príncipe (conto adaptado)</h3>
+<p>Uma viagem pelo mundo da imaginação.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>📝 Cadastro de Leitura</h2>
+
+<form>
+
+<input type="text" placeholder="Nome do estudante">
+
+<input type="text" placeholder="Título do conto">
+
+<input type="date">
+
+<textarea rows="5" placeholder="O que você aprendeu com a leitura?"></textarea>
+
+<button type="submit">
+Salvar Leitura
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+Escola Municipal José Rufino • LeituraPlay © 2026
+
+</footer>
+
+</div>
+
+</body>
+</html>
